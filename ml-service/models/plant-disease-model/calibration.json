@@ -1,0 +1,10 @@
+{
+  "temperature": 0.8845188130635788,
+  "n": 302,
+  "nll_before": 1.444065513326227,
+  "nll_after": 1.431728766930221,
+  "ece_before": 0.10527309113272877,
+  "ece_after": 0.08078068461964796,
+  "split": "plantdoc_validation",
+  "bins": 15
+}

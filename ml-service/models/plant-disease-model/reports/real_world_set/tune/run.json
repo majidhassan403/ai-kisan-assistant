@@ -1,0 +1,14 @@
+{
+  "split": "tune",
+  "set_fingerprint": "f19f6039c99556377fbd6bf1d322a428f843413bb728b0d01e9755ce722e1477",
+  "model": "/content/drive/MyDrive/plant-disease/stage1/plantvillage-mobilenetv2",
+  "revision": null,
+  "model_fingerprint": "f1a98e77629c36b5fe90a0fbed7ba56f097ce419c6dad8456bd135f36ea8d426",
+  "threshold": 0.85,
+  "predictor": "app_predictor:diagnose",
+  "strategy": "B",
+  "date": "2026-10-11",
+  "n": 25,
+  "end_to_end_pass_rate": 0.08,
+  "top1_reached": 0.12
+}

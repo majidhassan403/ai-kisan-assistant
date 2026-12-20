@@ -1,0 +1,64 @@
+.disease-detection {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.disease-detection h2 {
+    color: #354b27;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.disease-detection p {
+    color: #666;
+}
+
+.disease-detection input {
+    display: block;
+    width: 100%;
+    margin: 25px 0;
+}
+
+.plant-preview {
+    width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.disease-detection button {
+    background: #526b36;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.disease-detection button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.prediction-results {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.prediction-item {
+    padding: 15px;
+    margin-top: 12px;
+    background: #f3f5ed;
+    border-radius: 10px;
+}
+
+.error {
+    color: #d32f2f !important;
+}

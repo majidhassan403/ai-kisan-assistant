@@ -1,0 +1,26 @@
+file,split,true,pred,status,confidence,reached_model,top1_correct,top3_correct,pass
+images/Apple___Apple_scab/rw_001_Apple_Scab_Leaf.jpg,tune,Apple___Apple_scab,Grape___Black_rot,not_sure,0.45052772760391235,True,False,False,False
+images/Apple___healthy/rw_003_Apple_leaf.jpg,tune,Apple___healthy,Apple___healthy,ok,0.8700852990150452,True,True,True,True
+images/Apple___Cedar_apple_rust/rw_005_Apple_rust_leaf.jpg,tune,Apple___Cedar_apple_rust,Grape___Black_rot,not_sure,0.31042638421058655,True,False,False,False
+"images/Pepper,_bell___healthy/rw_007_Bell_pepper_leaf.jpg",tune,"Pepper,_bell___healthy",Tomato___Late_blight,not_sure,0.794654130935669,True,False,False,False
+"images/Pepper,_bell___Bacterial_spot/rw_008_Bell_pepper_leaf_spot.jpg",tune,"Pepper,_bell___Bacterial_spot",Tomato___Early_blight,not_sure,0.533536434173584,True,False,False,False
+images/Blueberry___healthy/rw_010_Blueberry_leaf.jpg,tune,Blueberry___healthy,Tomato___Late_blight,not_sure,0.44915881752967834,True,False,False,False
+images/Cherry_(including_sour)___healthy/rw_013_Cherry_leaf.jpg,tune,Cherry_(including_sour)___healthy,Corn_(maize)___Northern_Leaf_Blight,not_sure,0.38567915558815,True,False,False,False
+images/Corn_(maize)___Northern_Leaf_Blight/rw_015_Corn_leaf_blight.jpg,tune,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,not_sure,0.6377806067466736,True,False,True,False
+images/Corn_(maize)___Common_rust_/rw_018_Corn_rust_leaf.jpg,tune,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,ok,0.8611807823181152,True,False,True,False
+images/Peach___healthy/rw_020_Peach_leaf.jpg,tune,Peach___healthy,Peach___Bacterial_spot,not_sure,0.6337522268295288,True,False,False,False
+images/Potato___Early_blight/rw_022_Potato_leaf_early_blight.jpg,tune,Potato___Early_blight,Apple___Apple_scab,ok,0.9990578293800354,True,False,False,False
+images/Potato___Late_blight/rw_023_Potato_leaf_late_blight.jpg,tune,Potato___Late_blight,Tomato___Late_blight,ok,0.9845349788665771,True,False,True,False
+images/Raspberry___healthy/rw_025_Raspberry_leaf.jpg,tune,Raspberry___healthy,Tomato___Tomato_Yellow_Leaf_Curl_Virus,ok,0.9493932723999023,True,False,False,False
+images/Soybean___healthy/rw_026_Soyabean_leaf.jpg,tune,Soybean___healthy,Strawberry___healthy,not_sure,0.5053885579109192,True,False,False,False
+images/Squash___Powdery_mildew/rw_028_Squash_Powdery_mildew_leaf.jpg,tune,Squash___Powdery_mildew,Squash___Powdery_mildew,not_sure,0.46002432703971863,True,True,True,False
+images/Strawberry___healthy/rw_030_Strawberry_leaf.jpg,tune,Strawberry___healthy,Raspberry___healthy,ok,0.999809205532074,True,False,True,False
+images/Tomato___Early_blight/rw_033_Tomato_Early_blight_leaf.jpg,tune,Tomato___Early_blight,"Pepper,_bell___Bacterial_spot",ok,0.9973548650741577,True,False,False,False
+images/Tomato___Septoria_leaf_spot/rw_034_Tomato_Septoria_leaf_spot.jpg,tune,Tomato___Septoria_leaf_spot,"Pepper,_bell___Bacterial_spot",ok,0.999932050704956,True,False,False,False
+images/Tomato___healthy/rw_037_Tomato_leaf.jpg,tune,Tomato___healthy,Grape___Black_rot,not_sure,0.29464319348335266,True,False,False,False
+images/Tomato___Bacterial_spot/rw_039_Tomato_leaf_bacterial_spot.jpg,tune,Tomato___Bacterial_spot,Potato___Early_blight,not_sure,0.8443991541862488,True,False,False,False
+images/Tomato___Tomato_mosaic_virus/rw_042_Tomato_leaf_mosaic_virus.jpg,tune,Tomato___Tomato_mosaic_virus,Grape___Black_rot,not_sure,0.624846339225769,True,False,False,False
+images/Tomato___Tomato_Yellow_Leaf_Curl_Virus/rw_043_Tomato_leaf_yellow_virus.jpg,tune,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Strawberry___Leaf_scorch,not_sure,0.7319616079330444,True,False,False,False
+images/Tomato___Leaf_Mold/rw_045_Tomato_mold_leaf.jpg,tune,Tomato___Leaf_Mold,Strawberry___Leaf_scorch,not_sure,0.43185481429100037,True,False,False,False
+images/Grape___healthy/rw_047_grape_leaf.jpg,tune,Grape___healthy,Grape___healthy,ok,0.9459282159805298,True,True,True,True
+images/Grape___Black_rot/rw_050_grape_leaf_black_rot.jpg,tune,Grape___Black_rot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,not_sure,0.8480513095855713,True,False,True,False

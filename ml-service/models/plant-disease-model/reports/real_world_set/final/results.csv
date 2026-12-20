@@ -1,0 +1,26 @@
+file,split,true,pred,status,confidence,reached_model,top1_correct,top3_correct,pass
+images/Apple___Apple_scab/rw_002_Apple_Scab_Leaf.jpg,final,Apple___Apple_scab,Tomato___healthy,not_sure,0.298357754945755,True,False,False,False
+images/Apple___healthy/rw_004_Apple_leaf.jpg,final,Apple___healthy,Tomato___Late_blight,not_sure,0.8011065721511841,True,False,False,False
+"images/Pepper,_bell___healthy/rw_006_Bell_pepper_leaf.jpg",final,"Pepper,_bell___healthy",Tomato___healthy,not_sure,0.8183314800262451,True,False,False,False
+"images/Pepper,_bell___Bacterial_spot/rw_009_Bell_pepper_leaf_spot.jpg",final,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",ok,0.9993990659713745,True,True,True,True
+images/Blueberry___healthy/rw_011_Blueberry_leaf.jpg,final,Blueberry___healthy,Strawberry___Leaf_scorch,not_sure,0.368612140417099,True,False,False,False
+images/Cherry_(including_sour)___healthy/rw_012_Cherry_leaf.jpg,final,Cherry_(including_sour)___healthy,Squash___Powdery_mildew,not_sure,0.6887236833572388,True,False,False,False
+images/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/rw_014_Corn_Gray_leaf_spot.jpg,final,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,ok,0.9944924116134644,True,True,True,True
+images/Corn_(maize)___Northern_Leaf_Blight/rw_016_Corn_leaf_blight.jpg,final,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,ok,0.9894834160804749,True,False,True,False
+images/Corn_(maize)___Common_rust_/rw_017_Corn_rust_leaf.jpg,final,Corn_(maize)___Common_rust_,Tomato___Early_blight,not_sure,0.7889019846916199,True,False,False,False
+images/Peach___healthy/rw_019_Peach_leaf.jpg,final,Peach___healthy,Blueberry___healthy,not_sure,0.4960970878601074,True,False,False,False
+images/Potato___Early_blight/rw_021_Potato_leaf_early_blight.jpg,final,Potato___Early_blight,Tomato___Early_blight,not_sure,0.5511103272438049,True,False,True,False
+images/Raspberry___healthy/rw_024_Raspberry_leaf.jpg,final,Raspberry___healthy,Tomato___Late_blight,ok,0.9734259247779846,True,False,False,False
+images/Soybean___healthy/rw_027_Soyabean_leaf.jpg,final,Soybean___healthy,Strawberry___Leaf_scorch,not_sure,0.5752019286155701,True,False,False,False
+images/Squash___Powdery_mildew/rw_029_Squash_Powdery_mildew_leaf.jpg,final,Squash___Powdery_mildew,Tomato___Late_blight,not_sure,0.3376678228378296,True,False,False,False
+images/Strawberry___healthy/rw_031_Strawberry_leaf.jpg,final,Strawberry___healthy,Grape___Black_rot,not_sure,0.45610180497169495,True,False,False,False
+images/Tomato___Early_blight/rw_032_Tomato_Early_blight_leaf.jpg,final,Tomato___Early_blight,Tomato___Late_blight,ok,0.9051569104194641,True,False,True,False
+images/Tomato___Septoria_leaf_spot/rw_035_Tomato_Septoria_leaf_spot.jpg,final,Tomato___Septoria_leaf_spot,Tomato___Early_blight,ok,0.9999629259109497,True,False,True,False
+images/Tomato___healthy/rw_036_Tomato_leaf.jpg,final,Tomato___healthy,"Pepper,_bell___Bacterial_spot",ok,0.9951245188713074,True,False,False,False
+images/Tomato___Bacterial_spot/rw_038_Tomato_leaf_bacterial_spot.jpg,final,Tomato___Bacterial_spot,Tomato___Late_blight,not_sure,0.4243379235267639,True,False,False,False
+images/Tomato___Late_blight/rw_040_Tomato_leaf_late_blight.jpg,final,Tomato___Late_blight,Tomato___Late_blight,ok,0.9563230872154236,True,True,True,True
+images/Tomato___Tomato_mosaic_virus/rw_041_Tomato_leaf_mosaic_virus.jpg,final,Tomato___Tomato_mosaic_virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,not_sure,0.38302597403526306,True,False,False,False
+images/Tomato___Tomato_Yellow_Leaf_Curl_Virus/rw_044_Tomato_leaf_yellow_virus.jpg,final,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Grape___Esca_(Black_Measles),not_sure,0.1970507651567459,True,False,False,False
+images/Tomato___Leaf_Mold/rw_046_Tomato_mold_leaf.jpg,final,Tomato___Leaf_Mold,Potato___Early_blight,not_sure,0.7834750413894653,True,False,False,False
+images/Grape___healthy/rw_048_grape_leaf.jpg,final,Grape___healthy,Grape___Esca_(Black_Measles),not_sure,0.6332110166549683,True,False,False,False
+images/Grape___Black_rot/rw_049_grape_leaf_black_rot.jpg,final,Grape___Black_rot,Grape___Black_rot,ok,0.9955203533172607,True,True,True,True
