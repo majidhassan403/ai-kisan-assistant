@@ -1,0 +1,10 @@
+.git
+**/node_modules
+**/.env
+**/__pycache__
+**/*.pyc
+frontend/
+docs/
+*.backup
+/package.json
+/package-lock.json

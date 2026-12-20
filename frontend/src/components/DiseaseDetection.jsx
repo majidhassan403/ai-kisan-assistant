@@ -1,3 +1,4 @@
+
 import "./DiseaseDetection.css";
 import { useState } from "react";
 import { predictDisease } from "../services/diseaseService";
@@ -78,11 +79,11 @@ function DiseaseDetection() {
                     {result.map((item, index) => (
                         <div key={index} className="prediction-item">
                             <h4>
-                                {index + 1}. {item.label.replaceAll("_", " ")}
+                                {index + 1}. {item.disease}
                             </h4>
 
                             <p>
-                                Confidence: {(item.score * 100).toFixed(2)}%
+                                Confidence: {item.confidence.toFixed(2)}%
                             </p>
                         </div>
                     ))}
